@@ -1,38 +1,57 @@
 {{ define "main" }}
 <section class="page-head">
-  <p class="mono muted">// {{ upper .Title }}</p>
   <h1>{{ .Title }}</h1>
   {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
   {{ .Content }}
 </section>
 
+{{/* Subsecciones: por ejemplo, Writeups > Advent of Cyber 2026 */}}
+{{ with .Sections }}
+<section class="panel">
+  <div class="panel-head">
+    <span class="mono">Series</span>
+  </div>
+  <div class="cards">
+    {{ range . }}
+    <a class="card" href="{{ .RelPermalink }}">
+      {{ with .Params.plataforma }}<div class="card-top"><span class="tag">{{ . }}</span></div>{{ end }}
+      <h3>{{ .Title }}</h3>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      <span class="card-link mono">{{ len .RegularPages }} {{ if eq (len .RegularPages) 1 }}writeup{{ else }}writeups{{ end }}</span>
+    </a>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{/* Páginas de esta sección */}}
 {{ $pages := .RegularPages }}
 {{ if $pages }}
-  {{ range $pages.GroupByParam "area" }}
-  <section class="panel">
-    <div class="panel-head">
-      <span class="mono">// {{ with .Key }}{{ upper . }}{{ else }}GENERAL{{ end }}</span>
-      <span class="mono muted">{{ len .Pages }} registros</span>
-    </div>
-    <div class="cards">
-      {{ range .Pages }}
-      <a class="card" href="{{ .RelPermalink }}">
-        <div class="card-top">
-          <span class="mono muted">{{ .Date.Format "2006-01-02" }}</span>
-          {{ with .Params.dificultad }}<span class="tag">{{ . }}</span>{{ end }}
-        </div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ with .Params.summary }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
-        {{ with .Params.tags }}<div class="tags">{{ range first 5 . }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end }}
-        <span class="card-link mono">abrir →</span>
-      </a>
-      {{ end }}
-    </div>
-  </section>
+  {{ $grupos := $pages.GroupByParam "area" }}
+  {{ if $grupos }}
+    {{/* Proyectos: agrupados por el campo "area" */}}
+    {{ range $grupos }}
+    <section class="panel">
+      <div class="panel-head">
+        <span class="mono">{{ .Key }}</span>
+        <span class="mono muted">{{ len .Pages }}</span>
+      </div>
+      <div class="cards">
+        {{ range .Pages }}{{ partial "tarjeta.html" . }}{{ end }}
+      </div>
+    </section>
+    {{ end }}
+  {{ else }}
+    {{/* Series (p. ej. los días del Advent): en orden, del primero al último */}}
+    <section class="panel">
+      <div class="cards">
+        {{ range $pages.ByDate }}{{ partial "tarjeta.html" . }}{{ end }}
+      </div>
+    </section>
   {{ end }}
-{{ else }}
+{{ else if not .Sections }}
   <section class="panel empty">
-    <p class="mono"><span class="dot dot-wip"></span> Sin registros publicados todavía — contenido en preparación.</p>
+    <p class="mono">Todavía no hay nada publicado en esta sección.</p>
   </section>
 {{ end }}
 {{ end }}

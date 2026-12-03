@@ -1,0 +1,10 @@
+<a class="card" href="{{ .RelPermalink }}">
+  <div class="card-top">
+    <span class="mono muted">{{ .Date.Format "02/01/2006" }}</span>
+    {{ with .Params.dificultad }}<span class="tag">{{ . }}</span>{{ end }}
+  </div>
+  <h3>{{ .Title }}</h3>
+  <p>{{ with .Params.summary }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
+  {{ with .Params.tags }}<div class="tags">{{ range first 5 . }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end }}
+  <span class="card-link mono">Leer</span>
+</a>
