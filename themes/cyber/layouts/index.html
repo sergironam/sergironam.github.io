@@ -3,7 +3,7 @@
 {{ $publicados := 0 }}
 {{ range site.Data.proyectos }}{{ with site.GetPage .ruta }}{{ $publicados = add $publicados 1 }}{{ end }}{{ end }}
 {{ $writeups := 0 }}
-{{ with site.GetPage "/writeups" }}{{ $writeups = len .RegularPages }}{{ end }}
+{{ with site.GetPage "/writeups" }}{{ $writeups = len .RegularPagesRecursive }}{{ end }}
 
 <section class="panel hero">
   <div class="panel-head">
@@ -42,6 +42,28 @@
     <span class="kpi-label">Writeups</span>
     <span class="kpi-value">{{ $writeups }}</span>
     <span class="kpi-foot">TryHackMe · CTFs</span>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <span class="mono">Últimos Writeups</span>
+    <a class="mono" href="{{ "/writeups/" | relURL }}">Ver todos</a>
+  </div>
+  <div class="table">
+    {{ with site.GetPage "/writeups" }}
+      {{ $writeups := .RegularPagesRecursive.ByDate.Reverse }}
+      {{ range first 5 $writeups }}
+      <a class="row" href="{{ .RelPermalink }}">
+        <span class="mono muted">{{ .Date.Format "02/01" }}</span>
+        <span class="row-title">{{ .Title }}</span>
+        <span><span class="tag">{{ .CurrentSection.Title }}</span></span>
+        <span class="mono muted">Leer</span>
+      </a>
+      {{ else }}
+      <div class="row row-off"><span></span><span class="row-title">Todavía no hay writeups publicados.</span></div>
+      {{ end }}
+    {{ end }}
   </div>
 </section>
 

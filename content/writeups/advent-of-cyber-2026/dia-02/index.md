@@ -6,7 +6,7 @@ summary: ""
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
 dificultad: "Fácil"
-tags: ["Advent of Cyber", "TryHackMe"]
+tags: ["Advent of Cyber", "TryHackMe", "Autenticación", "MFA"]
 herramientas: []
 ---
 
