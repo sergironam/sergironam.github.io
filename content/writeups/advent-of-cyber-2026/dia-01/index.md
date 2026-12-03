@@ -1,7 +1,7 @@
 ---
 title: "Advent of Cyber 2026 · Día 1: Who is Home? - Cuentas de usuario"
 date: 2026-12-01
-draft: true
+draft: false
 summary: "Grupos, usuarios y eventos de acceso."
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"

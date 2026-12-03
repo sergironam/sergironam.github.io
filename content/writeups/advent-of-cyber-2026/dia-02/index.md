@@ -1,7 +1,7 @@
 ---
 title: "Advent of Cyber 2026 · Día 2: Key Under the Mat — Seguridad de contraseñas"
 date: 2026-12-02
-draft: true
+draft: false
 summary: ""
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
