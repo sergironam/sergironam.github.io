@@ -1,6 +1,6 @@
 ---
 title: "Advent of Cyber 2026 · Día 2: Key Under the Mat — Seguridad de contraseñas"
-date: 2026-12-02T09:39:38+01:00
+date: 2026-12-02
 draft: true
 summary: ""
 area: "Advent of Cyber 2026"

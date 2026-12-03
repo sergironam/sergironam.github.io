@@ -1,6 +1,6 @@
 ---
 title: "Advent of Cyber 2026 · Día 3: "
-date: 2026-12-03T09:38:14+01:00
+date: 2026-12-03
 draft: true
 summary: "En proceso"
 area: "Advent of Cyber 2026"

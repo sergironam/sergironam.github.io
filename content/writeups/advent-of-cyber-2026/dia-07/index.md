@@ -1,6 +1,6 @@
 ---
 title: "Advent of Cyber 2026 · Día 7: [tema del día]"
-date: 2026-12-07T09:38:34+01:00
+date: 2026-12-07
 draft: true
 summary: "Una o dos frases: de qué trata el reto y qué se aprende."
 area: "Advent of Cyber 2026"
