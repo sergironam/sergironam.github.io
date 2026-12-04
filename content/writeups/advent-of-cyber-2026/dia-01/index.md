@@ -1,5 +1,5 @@
 ---
-title: "Advent of Cyber 2026 · Día 1: Who is Home? - Cuentas de usuario"
+title: "Día 1: Who is Home? - Cuentas de usuario"
 date: 2026-12-01
 draft: false
 summary: "Grupos, usuarios y eventos de acceso."

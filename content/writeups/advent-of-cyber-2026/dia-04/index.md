@@ -1,8 +1,8 @@
 ---
-title: "Advent of Cyber 2026 · Día 4: [tema del día]"
+title: "Día 4: /home Alone - Primeros pasos en Linux"
 date: 2026-12-04
-draft: true
-summary: "Una o dos frases: de qué trata el reto y qué se aprende."
+draft: false
+summary: ""
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
 dificultad: "Fácil"
@@ -10,10 +10,16 @@ tags: ["Advent of Cyber", "TryHackMe"]
 herramientas: []
 ---
 
+
 ## Tema del día
+
+
 
 
 ## Tarea
 
 
+
 ## Conclusiones
+
+

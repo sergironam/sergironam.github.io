@@ -1,5 +1,5 @@
 ---
-title: "Advent of Cyber 2026 · Día 3: Gone Phishing - ¿Qué es el Phishing?"
+title: "Día 3: Gone Phishing - ¿Qué es el Phishing?"
 date: 2026-12-03
 draft: false
 summary: "En proceso"

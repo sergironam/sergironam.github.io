@@ -1,8 +1,8 @@
 ---
-title: "Advent of Cyber 2026 · Día 2: Key Under the Mat - Seguridad de contraseñas"
+title: "Día 2: Key Under the Mat - Seguridad de contraseñas"
 date: 2026-12-02
 draft: false
-summary: ""
+summary: "Contraseñas débiles, cómo se atacan y cómo defenderlas con contraseñas robustas, un gestor de contraseñas y el doble factor (MFA)."
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
 dificultad: "Fácil"
