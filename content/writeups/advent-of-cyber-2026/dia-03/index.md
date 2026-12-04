@@ -2,7 +2,7 @@
 title: "Día 3: Gone Phishing - ¿Qué es el Phishing?"
 date: 2026-12-03
 draft: false
-summary: "En proceso"
+summary: "Qué es el Phishing, funcionamiento, de que se aprovecha y como evitarlo."
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
 dificultad: "Fácil"
