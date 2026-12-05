@@ -1,5 +1,5 @@
 ---
-title: "Advent of Cyber 2026 · Día 7: [tema del día]"
+title: "Día 7: Home (Page) Alone - "
 date: 2026-12-07
 draft: true
 summary: "Una o dos frases: de qué trata el reto y qué se aprende."

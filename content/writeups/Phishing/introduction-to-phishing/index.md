@@ -1,7 +1,7 @@
 ---
 title: "SOC Simulator: Introduction to Phishing"
-date: 2026-12-05
-draft: true
+date: 2026-12-07
+draft: false
 summary: "Primer contacto con el SOC Simulator de TryHackMe: cómo llegan las alertas, cómo se investigan y cómo se documenta cada caso."
 plataforma: "TryHackMe · SOC Simulator"
 dificultad: "Fácil"

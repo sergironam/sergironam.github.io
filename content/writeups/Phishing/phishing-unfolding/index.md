@@ -1,7 +1,7 @@
 ---
 title: "SOC Simulator: Phishing Unfolding"
-date: 2026-12-05
-draft: true
+date: 2026-12-07
+draft: false
 summary: "Triaje de alertas durante un ataque de phishing en curso dentro de una red corporativa: investigación, clasificación y documentación de cada caso."
 plataforma: "TryHackMe · SOC Simulator"
 dificultad: "Media"
