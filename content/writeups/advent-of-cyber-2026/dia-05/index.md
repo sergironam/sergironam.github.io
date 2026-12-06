@@ -60,7 +60,7 @@ exiftool Downloads/WarevilleGazetteAnnualReport2025.pdf
 
 ## Conclusiones
 - **Un ataque empieza antes de lo que creemos.** La fase de reconocimiento es silenciosa, el atacante solo lee información pública, no toca ningún sistema y no deja rastro en los logs del sistema. 
-- **Un dato suelto parece inofensivo, muchos, no.** Una página de empleados, un archivo robots.txt, un PDF y una biografía no revelan nada por separado. Combinados, proporcionan lol necesario para escribir un correo personalizado a una persona concreta: con datos como: nombre, cargo, correo, usuario y datos personales.
+- **Un dato suelto parece inofensivo, muchos, no.** Una página de empleados, un archivo robots.txt, un PDF y una biografía no revelan nada por separado. Combinados, proporcionan lo necesario para escribir un correo personalizado a una persona concreta con datos como: nombre, cargo, correo, usuario y datos personales.
 - **No enlazar una página no es ocultarla.** robots.txt es una petición a los buscadores, no una medida de seguridad, y además señala exactamente lo que no se quiere que se vea. Lo que no deba ser público tiene que protegerse con autenticación o directamente no publicarse.
 - **La importancia de los metadatos.** Los documentos guardan el usuario de quien los creó, el programa y las fechas y nadie los revisa antes de publicarlos. Se pueden limpiar fácilmente, con `exiftool -all= archivo.pdf`.
 - **Reutilizar un nombre de usuario relaciona identidades.** Igual que reutilizar contraseñas facilita el *credential stuffing* ([día 2](../dia-02/)), usar el mismo usuario en todas partes permite a un atacante seguir tu pista en diferentes lugares
