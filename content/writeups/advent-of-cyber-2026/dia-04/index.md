@@ -87,7 +87,7 @@ Tenemos que buscar donde está la flag y introducirla en el reto.
 
 ## Conclusiones
 - **No se puede defender lo que no se conoce.** Hacer inventario es el punto de partida, si no sabemos qué equipos hay, qué se ejecutan ni quién tiene acceso, cualquier medida que tomemos no será completa.
-- **Las máquinas olvidadas son un riesgo real.** Un equipo abandonado suele tener el **sistema desactualizado**, **servicios vulnerables** que nadie vigila y **credenciales antiguas** que siguen funcionando. Es justo lo que busca un atacante para usar como puerta trasera.
+- **Las máquinas olvidadas son un riesgo.** Un equipo abandonado suele tener el **sistema desactualizado**, **servicios vulnerables** que nadie vigila y **credenciales antiguas** que siguen funcionando. Es justo lo que busca un atacante para usar como puerta trasera.
 - **La importancia de los servicios.** Un servicio se ejecuta en segundo plano, arranca con el sistema y pasa desapercibido. Usar servicios es una de las formas más comunes de **persistencia**, así que revisar qué servicios hay en una máquina y qué ejecutan es una parte de cualquier investigación.
 - **La importancia de los comandos.** Saber que usuario eres, en que ruta estás, qué versión usa el sistema, cuánto tiempo lleva encendido y qué servicios tiene nos permite hacernos una idea del estado de un equipo.
 - **La terminal de Linux es imprescindible.** La mayoría de servidores funcionan con **Linux** y muchas veces la única forma de investigarlos es por SSH desde su línea de comandos. Moverse con soltura es clave.

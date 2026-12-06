@@ -89,5 +89,5 @@ Orden a seguir con cada alerta:
 - **El informe importa tanto como el veredicto.** Un informe tiene que permitir que otro analista entienda qué ha pasado, ver las comprobaciones realizadas y qué hay que hacer exactamente sin revisar la alerta.
 ---
 
-Siguiente: [Phishing Unfolding: triaje de alertas](../phishing-unfolding/)
+Siguiente: [Phishing Unfolding: triaje de alertas](../phishing-analysis/)
 
