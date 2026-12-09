@@ -1,8 +1,8 @@
 ---
 title: "Día 7: Home (Page) Alone - "
-date: 2026-12-07
+date: 2026-12-08
 draft: true
-summary: "Una o dos frases: de qué trata el reto y qué se aprende."
+summary: "Tema"
 area: "Advent of Cyber 2026"
 plataforma: "TryHackMe"
 dificultad: "Fácil"
@@ -10,10 +10,16 @@ tags: ["Advent of Cyber", "TryHackMe"]
 herramientas: []
 ---
 
+
 ## Tema del día
+
 
 
 ## Tarea
 
 
+
 ## Conclusiones
+
+
+
